@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>MINIPAUTAS</title>
+</head>
+<body>
+    <header class="menu">
+        <div class="logo">
+            <img src="images/Nova Logo-Photoroom.png" alt="Logo Minipautas">
+        </div>
+
+        <!-- Botão hambúrguer -->
+        <div class="menu-toggle" id="menu-toggle">
+            &#9776;
+        </div>
+
+        <nav class="links" id="nav-links">
+            <a href="sobrenos.html">Sobre</a>
+            <div id="dropdown">
+                <a href="#">Edição 2025 &#9662;</a>
+                <div id="dropdown-content">
+                    <a href="https://forms.gle/EmxLQ3GGFiNhMgLD7" target="_blank">Inscrições</a>
+                    <a href="#">Em breve...</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="avisos">
+        <h2>MINIPAUTAS</h2>
+        <p><i><b>"Trabalhando pela ampliação e democratização<br> do Modelo das Nações Unidas."</b></i></p>
+    </section>
+
+    <footer>
+  <p><strong>MiniPautas</strong><br>
+  "Trabalhando pela ampliação e democratização do Modelo das Nações Unidas."</p>
+
+  <div class="social-icons">
+    <a href="https://www.instagram.com/minipautas" target="_blank" aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://chat.whatsapp.com/GXANP5vR8H85RayhJuybFu?mode=ems_copy_t" target="_blank" aria-label="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <div class="copy">
+    © 2025 MiniPautas — Desenvolvido por <strong>@fixzinl</strong>
+  </div>
+</footer>
+    <script>
+        // Função do menu hambúrguer
+        const toggle = document.getElementById('menu-toggle');
+        const nav = document.getElementById('nav-links');
+
+        toggle.addEventListener('click', () => {
+            if (nav.style.display === "flex") {
+                nav.style.display = "none";
+            } else {
+                nav.style.display = "flex";
+            }
+        });
+    </script>
+</body>
+</html>

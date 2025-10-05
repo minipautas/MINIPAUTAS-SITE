@@ -1,0 +1,12 @@
+body{
+    margin:0;
+}
+.cronograma{
+    justify-content:center;
+    text-align: center;
+    align-items: center;
+}
+.cronograma img{
+    text-align: center;
+    width:1600px;
+}
